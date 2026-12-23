@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">Kitapligim</string>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kimlik_satiri">BPR251 Ödev 3 | Hayriye Nisa Özkan | 250053430</string>
+    <string name="kitap_bul">Kitap Bul</string>
+    <string name="kitap_ekle">Kitap Ekle</string>
+    <string name="kitap_detayi">Kitap Detayı</string>
+    <string name="sil_onay_baslik">Kitabı Sil</string>
+    <string name="sil_onay_mesaj">Bu kitabı kitaplığınızdan kalıcı olarak silmek istediğinize emin misiniz?</string>
+    <string name="sil">Sil</string>
+    <string name="iptal">İptal</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="ara">Ara</string>
+    <string name="kitapliga_ekle">Kitaplığa Ekle</string>
+    <string name="kitapliginda">✓ Kitaplığında</string>
 </resources>
