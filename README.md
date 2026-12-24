@@ -1,22 +1,23 @@
-# BPR 251 Mobil Uygulama Geliştirme – Ödev 4: Kitaplığım
+# BPR 251 Ödev 4 Kitaplığım Kitap Kulübü (Firebase ve Yayın)
 
-* **Ders:** BPR 251 Mobil Uygulama Geliştirme
-* **Ödev:** Ödev 4 – Kitaplığım (Room 3, DataStore, Open Library)
-* **Ad Soyad:** Hayriye Nisa Özkan
-* **Öğrenci No:** 250053430
-* **GitHub Deposu:** https://github.com/nisaaozkannn/bpr251-odev4-250053430.git
+Ders Kodu: BPR 251
+Ders Adı: Mobil Uygulama Geliştirme
+Dönem: 2026-2027 Güz
+Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+Ödev No: 4
+Ödev Adı: Kitaplığım Kitap Kulübü (Firebase ve Yayın)
+Öğrenci Adı Soyadı: Hayriye Nisa Özkan
+Öğrenci No: 250053430
+Program: Bilgisayar Programcılığı
+GitHub Kullanıcı Adı: nisaaozkannn
+GitHub Repo Linki: 
 
-## Uygulama Özellikleri
-* **Room 3 (`androidx.room3` + KSP):** Kitap kayıtları yerel SQLite veritabanında (`kitaplik.db`) kalıcı olarak saklanır. İlk açılışta tablo boşsa 8 örnek kitap otomatik yüklenir.
-* **Preferences DataStore:** Kullanıcının seçtiği kitap türü filtresi (`secili_tur`) uygulama kapatılıp açılsa bile korunur.
-* **Open Library API (Retrofit + Kotlinx Serialization):** Uzak sunucudan kitap arama yapılır, sonuçlar listelenir, sayfa sayısı (1-5000) doğrulamasıyla yerel kitaplığa eklenir ve zaten kayıtlı olan kitaplar `✓ Kitaplığında` olarak işaretlenir.
+## Uygulama ve Firebase Kurulumu
+- **applicationId:** `com.hayriyenisaozkan.kitapligim` (kendi `build.gradle.kts` dosyanızdaki değerle eşleştirin)
+- Firebase Console'da yeni proje açıp bu `applicationId` ile Android uygulamasını kaydedin.
+- İndirdiğiniz `google-services.json` dosyasını `app/` klasörüne kopyalayın.
+- Authentication (E-posta/Şifre) ve Cloud Firestore servislerini etkinleştirin, `firestore.rules` dosyasını kurallara yapıştırın.
 
-## Ekran Görüntüleri
-
-| Liste Ekranı | Tür Filtresi (Kalıcı) | Silme Onayı |
-| :---: | :---: | :---: |
-| ![Liste](ekran_goruntuleri/01_liste.png) | ![Filtre](ekran_goruntuleri/02_filtre_kalici.png) | ![Silme](ekran_goruntuleri/03_detay_silme.png) |
-
-| Open Library Arama | Kitaplığa Eklendi İşareti |
-| :---: | :---: |
-| ![Arama](ekran_goruntuleri/04_kitap_bul.png) | ![Eklendi](ekran_goruntuleri/05_eklendi_isareti.png) |
+## İlgili Belgeler
+- [Firestore Güvenlik Kuralları](firestore.rules)
+- [Veri Envanteri ve Yapay Zekâ Kullanımı](VERI_VE_YAPAY_ZEKA.md)
