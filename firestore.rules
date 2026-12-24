@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /incelemeler/{incelemeId} {
+      allow read: if request.auth != null;
+
+      allow create: if request.auth != null
+        && request.resource.data.sahipId == request.auth.uid
+        && request.resource.data.puan is int
+        && request.resource.data.puan >= 1
+        && request.resource.data.puan <= 5
+        && request.resource.data.yorum is string
+        && request.resource.data.yorum.size() >= 10
+        && request.resource.data.yorum.size() <= 300
+        && request.resource.data.keys().hasOnly([
+          'sahipId', 'kitapAdi', 'puan', 'yorum', 'olusturmaZamani'
+        ]);
+
+      allow delete: if request.auth != null
+        && resource.data.sahipId == request.auth.uid;
+    }
+  }
+}
