@@ -1,10 +1,10 @@
-# BPR 251 Mobil Uygulama Geliştirme – Ödev 3: Kitaplığım
+# BPR 251 Mobil Uygulama Geliştirme – Ödev 4: Kitaplığım
 
 * **Ders:** BPR 251 Mobil Uygulama Geliştirme
-* **Ödev:** Ödev 3 – Kitaplığım (Room 3, DataStore, Open Library)
+* **Ödev:** Ödev 4 – Kitaplığım (Room 3, DataStore, Open Library)
 * **Ad Soyad:** Hayriye Nisa Özkan
 * **Öğrenci No:** 250053430
-* **GitHub Deposu:** https://github.com/nisaaozkannn/bpr251-odev3-250053430.git
+* **GitHub Deposu:** 
 
 ## Uygulama Özellikleri
 * **Room 3 (`androidx.room3` + KSP):** Kitap kayıtları yerel SQLite veritabanında (`kitaplik.db`) kalıcı olarak saklanır. İlk açılışta tablo boşsa 8 örnek kitap otomatik yüklenir.
