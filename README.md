@@ -4,7 +4,7 @@
 * **Ödev:** Ödev 4 – Kitaplığım (Room 3, DataStore, Open Library)
 * **Ad Soyad:** Hayriye Nisa Özkan
 * **Öğrenci No:** 250053430
-* **GitHub Deposu:** 
+* **GitHub Deposu:** https://github.com/nisaaozkannn/bpr251-odev4-250053430.git
 
 ## Uygulama Özellikleri
 * **Room 3 (`androidx.room3` + KSP):** Kitap kayıtları yerel SQLite veritabanında (`kitaplik.db`) kalıcı olarak saklanır. İlk açılışta tablo boşsa 8 örnek kitap otomatik yüklenir.
