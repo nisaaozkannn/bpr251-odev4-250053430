@@ -10,7 +10,7 @@ Dönem: 2026-2027 Güz
 Öğrenci No: 250053430
 Program: Bilgisayar Programcılığı
 GitHub Kullanıcı Adı: nisaaozkannn
-GitHub Repo Linki: 
+GitHub Repo Linki: https://github.com/nisaaozkannn/bpr251-odev4-250053430.git
 
 ## Uygulama ve Firebase Kurulumu
 - **applicationId:** `com.hayriyenisaozkan.kitapligim` (kendi `build.gradle.kts` dosyanızdaki değerle eşleştirin)
